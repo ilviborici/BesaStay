@@ -1,7 +1,7 @@
 # BesaStay — Sprint 1
 
 ## What the program does
-BesaStay is a console booking and property management system for Albanian guesthouses and cabins across Theth, Berat, Gjirokastër, and Ksamil. All state validation and booking invariants live inside the model classes, while `BesaStayConsole` handles terminal formatting and safe input parsing.
+BesaStay is a console booking and property management system for Albanian guesthouses and cabins. All state validation and booking invariants live inside the model classes, while `BesaStayConsole` handles terminal formatting and safe input parsing.
 
 
 ## Menu
