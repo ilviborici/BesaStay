@@ -6,7 +6,7 @@ Team name: BesaStay
 | Name | GitHub username |
 |------|-----------------|
 | Ilvi Borici | ilviborici |
-| Klevis Halaj | klevishalaj |
+| Klevis Hala | klevishala |
 | Fabio Banaj | fabiobanaj |
 | Erlind Bashaj | erlindbashaj |
 
